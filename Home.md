@@ -8,10 +8,10 @@ git clone https://github.com/nyu-software-engineering/ethereum-marketplacer.git
 # cd to the repository directory
 cd ethereum-marketplacer
 
-#setup npm
+# setup npm
 npm install
 
-#install ganache
+# install ganache
 choose for your respective machine at: http://truffleframework.com/ganache/
 
 #
